@@ -75,7 +75,7 @@ Sampatti Sathi addresses the challenge of inaccessible scheme information for fa
 - **External Services**: OpenAI API for Whisper (STT), TTS, and GPT-4o (LLM).
 - **Data Flow**: User speech → Transcription → RAG Query → Conversational Response → Audio Output.
 
-[Insert architecture diagram here if hosted on GitHub; otherwise, refer to PPT.]
+
 
 ## Technology Stack
 
@@ -122,9 +122,9 @@ This project is licensed under the MIT License - see the [LICENSE](LICENSE) file
 ## Acknowledgments
 
 - Inspired by the need to support India’s 100M+ small farmers.
-- Built during [Hackathon Name] on August 17, 2025.
+- Built during [Capital One Launchpad Hackathon] on August 17, 2025.
 - Thanks to xAI and OpenAI for API support.
 
 ## Contact
 
-For questions or collaboration, reach out at [your-email@example.com].
+For questions or collaboration, reach out at [rithikasivapuranam.s@gmail.com].
