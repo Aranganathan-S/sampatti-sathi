@@ -117,8 +117,7 @@ We welcome contributions! To get started:
 
 ## License
 
-This project is licensed under the MIT License - see the [LICENSE](LICENSE) file for details.
-
+This project is licensed under the MIT License.
 ## Acknowledgments
 
 - Inspired by the need to support India’s 100M+ small farmers.
