@@ -19,7 +19,7 @@ function App() {
         formData.append('audio', blob, 'audio.webm');
 
         try {
-          const res = await axios.post('http://localhost:5000/process_audio', formData);
+          const res = await axios.post('https://sampatti-sathi.onrender.com/process_audio', formData);
           setResponseText(res.data.text);
           const audioBlob = new Blob([Uint8Array.from(atob(res.data.audio), c => c.charCodeAt(0))], { type: 'audio/mp3' });
           setAudioUrl(URL.createObjectURL(audioBlob));
