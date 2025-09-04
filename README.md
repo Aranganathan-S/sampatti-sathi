@@ -1,7 +1,19 @@
 # Sampatti Sathi: AI-Powered Farmer Assistant
 
-Welcome to **Sampatti Sathi**, an innovative application designed to empower farmers by providing personalized, conversational access to government schemes in India. Built for the [Hackathon Name] on August 17, 2025, this app uses AI to guide farmers through eligibility criteria using speech input, leveraging Retrieval-Augmented Generation (RAG) and natural language processing.
+Welcome to **Sampatti Sathi**, an innovative application designed to empower farmers by providing personalized, conversational access to government schemes in India. Built for the [Hackathon Name] on August 17, 2025, this app uses AI to guide farmers through eligibility criteria using speech input, leveraging Retrieval-Augmented Generation (RAG) and natural language
+processing. 
 
+# POI DENGI SAVU YERI PUKA DA SHOW ME YOUR OOGIEBOOGIES
+```
+https://youtu.be/SwWiT31DUfs?si=Z5c4YmMfyVt0bINU
+https://youtu.be/SwWiT31DUfs?si=Z5c4YmMfyVt0bINU
+https://youtu.be/SwWiT31DUfs?si=Z5c4YmMfyVt0bINU
+https://youtu.be/SwWiT31DUfs?si=Z5c4YmMfyVt0bINU
+https://youtu.be/SwWiT31DUfs?si=Z5c4YmMfyVt0bINU
+https://youtu.be/SwWiT31DUfs?si=Z5c4YmMfyVt0bINU
+https://youtu.be/SwWiT31DUfs?si=Z5c4YmMfyVt0bINU
+https://youtu.be/SwWiT31DUfs?si=Z5c4YmMfyVt0bINU
+```
 ## Overview
 
 Sampatti Sathi addresses the challenge of inaccessible scheme information for farmers, especially those with language barriers or limited digital literacy. The app allows farmers to speak in English, Hindi, Tamil, or Kannada, receives conversational responses, and provides audio feedback, making it highly accessible.
