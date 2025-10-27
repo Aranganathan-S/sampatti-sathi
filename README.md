@@ -1,6 +1,6 @@
 # Sampatti Sathi: AI-Powered Farmer Assistant
 
-Welcome to **Sampatti Sathi**, an innovative application designed to empower farmers by providing personalized, conversational access to government schemes in India. Built for the [Hackathon Name] on August 17, 2025, this app uses AI to guide farmers through eligibility criteria using speech input, leveraging Retrieval-Augmented Generation (RAG) and natural language processing.
+Welcome to **Sampatti Sathi**, an innovative application designed to empower farmers by providing personalized, conversational access to government schemes in India. Built for the Capital One Hackathon on August 17, 2025, this app uses AI to guide farmers through eligibility criteria using speech input, leveraging Retrieval-Augmented Generation (RAG) and natural language processing.
 
 ## Overview
 
