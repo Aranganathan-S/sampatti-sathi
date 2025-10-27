@@ -22,7 +22,7 @@ openai_api_key = os.getenv('OPENAI_API_KEY')
 client = OpenAI(api_key=openai_api_key)
 
 app = Flask(__name__)
-CORS(app, origins=["*"])  # Allow all origins for now; restrict later
+CORS(app, origins=["*"])  
 app.config['SECRET_KEY'] = os.urandom(24)
 app.config['SESSION_TYPE'] = 'filesystem'
 Session(app)
